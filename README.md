@@ -1,2 +1,2 @@
 # home_library
-Simple sql projet of home library
+Simple sql projeсt of home library not use in the life
